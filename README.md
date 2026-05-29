@@ -8,7 +8,7 @@ This project focuses on clean UI design, responsive layouts, smooth styling, and
 ## 🚀 Live Demo
 
 🌐 Live Website:  
-https://cohort-assingment-5.vercel.app/
+https://two-leaves-and-a-bud-organic-tea-umber.vercel.app/
 
 📂 GitHub Repository:  
 https://github.com/Mashaallah12/Two-Leaves-and-a-Bud-Organic-Tea
